@@ -4,12 +4,24 @@ import path from "path";
 const nextConfig: NextConfig = {
   turbopack: {
     root: path.resolve(__dirname),
-    // Tell Turbopack to ignore the parent foundry folders
     resolveAlias: {
       // Optional: alias specific paths if needed
     },
   },
-  // This helps prevent scanning outside the frontend folder
+
+  output: 'export',
+  distDir: 'out',
+
+  images: {
+    unoptimized: true,
+  },
+
+  basePath: "",
+  assetPrefix: "./",
+  
+  // FIXED: Added comma here
+  trailingSlash: true, 
+
   typescript: {
     ignoreBuildErrors: true, 
   }

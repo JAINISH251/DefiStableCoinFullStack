@@ -1,0 +1,557 @@
+[00:00:12.619] Server  LOG     ✓ Ready in 12.2s
+[00:00:15.641] Server  LOG     ○ Compiling / ...
+[00:01:22.345] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:25.209] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:01:26.706] Browser WARN    Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[00:01:26.829] Browser WARN    [Reown Config] Failed to fetch remote project configuration. Using local/default values. {}
+[00:01:43.008] Server  LOG     ✓ Finished filesystem cache database compaction in 17.0s
+[00:01:43.010] Server  LOG     ✓ Finished writing to filesystem cache in 14.5s
+[00:03:46.511] Server  LOG     ✓ Compiled in 1106ms
+[00:03:51.972] Server  LOG     ✓ Compiled in 134ms
+[00:04:02.641] Server  LOG     ✓ Compiled in 9.8s
+[00:04:03.218] Browser ERROR   ./app/page.tsx:277:2
+Parsing ecmascript source code failed
+  275 |     </div>
+  276 |   );
+> 277 | }
+      |  ^
+
+Expected '}', got '<eof>'
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:04:14.937] Server  LOG     ✓ Compiled in 458ms
+[00:04:22.317] Server  LOG     ✓ Compiled in 237ms
+[00:04:26.598] Server  LOG     ✓ Compiled in 139ms
+[00:04:28.163] Server  LOG     ✓ Compiled in 62ms
+[00:04:32.516] Server  LOG     ✓ Compiled in 78ms
+[00:05:06.993] Server  LOG     ✓ Compiled in 2.4s
+[00:05:07.217] Browser ERROR   ./app/page.tsx:113:9
+Parsing ecmascript source code failed
+  111 |    const Liquidate = async () => {
+  112 |
+> 113 |   const hash await writeContract(config, {
+      |         ^^^^
+  114 |
+  115 |   address: DSC_ADDRESS,
+  116 |
+
+'const' declarations must be initialized
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:05:07.217] Browser ERROR   ./app/page.tsx:113:14
+Parsing ecmascript source code failed
+  111 |    const Liquidate = async () => {
+  112 |
+> 113 |   const hash await writeContract(config, {
+      |              ^^^^^
+  114 |
+  115 |   address: DSC_ADDRESS,
+  116 |
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:05:11.212] Browser ERROR   ./app/page.tsx:113:9
+Parsing ecmascript source code failed
+  111 |    const Liquidate = async () => {
+  112 |
+> 113 |   const hash await writeContractA(config, {
+      |         ^^^^
+  114 |
+  115 |   address: DSC_ADDRESS,
+  116 |
+
+'const' declarations must be initialized
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:05:11.212] Browser ERROR   ./app/page.tsx:113:14
+Parsing ecmascript source code failed
+  111 |    const Liquidate = async () => {
+  112 |
+> 113 |   const hash await writeContractA(config, {
+      |              ^^^^^
+  114 |
+  115 |   address: DSC_ADDRESS,
+  116 |
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:05:15.576] Server  LOG     ✓ Compiled in 245ms
+[00:05:16.207] Browser ERROR   ./app/page.tsx:136:7
+Ecmascript file had an error
+  134 |   account: address, // liquidator
+  135 | });
+> 136 | const hash = await writeContract(config, request);
+      |       ^^^^
+  137 | if(publicClient){
+  138 |   await publicClient.waitForTransactionReceipt({ hash });
+  139 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:05:22.080] Server  LOG     ✓ Compiled in 131ms
+[00:05:23.225] Browser ERROR   ./app/page.tsx:136:7
+Ecmascript file had an error
+  134 |   account: address, // liquidator
+  135 | });
+> 136 | const hash = await writeContract(config, request);
+      |       ^^^^
+  137 | if(publicClient){
+  138 |   await publicClient.waitForTransactionReceipt({ hash });
+  139 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:05:26.208] Browser ERROR   ./app/page.tsx:136:7
+Ecmascript file had an error
+  134 |   account: address, // liquidator
+  135 | });
+> 136 | const hash = await writeContract(config, request);
+      |       ^^^^
+  137 | if(publicClient){
+  138 |   await publicClient.waitForTransactionReceipt({ hash });
+  139 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:06:35.048] Server  LOG     ✓ Compiled in 193ms
+[00:06:35.205] Browser ERROR   ./app/page.tsx:136:7
+Ecmascript file had an error
+  134 |   account: address, // liquidator
+  135 | });
+> 136 | const hash = await writeContract(config, request);
+      |       ^^^^
+  137 | if(publicClient){
+  138 |   await publicClient.waitForTransactionReceipt({ hash });
+  139 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:06:44.789] Server  LOG     ✓ Compiled in 324ms
+[00:06:45.212] Browser ERROR   ./app/page.tsx:136:7
+Ecmascript file had an error
+  134 |   account: address, // liquidator
+  135 | });
+> 136 | const hash = await writeContract(config, request);
+      |       ^^^^
+  137 | if(publicClient){
+  138 |   await publicClient.waitForTransactionReceipt({ hash });
+  139 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:06:47.825] Server  LOG     ✓ Compiled in 290ms
+[00:06:48.222] Browser ERROR   ./app/page.tsx:136:7
+Ecmascript file had an error
+  134 |   account: address, // liquidator
+  135 | });
+> 136 | const hash = await writeContract(config, request);
+      |       ^^^^
+  137 | if(publicClient){
+  138 |   await publicClient.waitForTransactionReceipt({ hash });
+  139 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:06:52.568] Server  LOG     ✓ Compiled in 278ms
+[00:06:53.218] Browser ERROR   ./app/page.tsx:136:7
+Ecmascript file had an error
+  134 |   account: address, // liquidator
+  135 | });
+> 136 | const hash = await writeContract(config, request);
+      |       ^^^^
+  137 | if(publicClient){
+  138 |   await publicClient.waitForTransactionReceipt({ hash });
+  139 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:07:43.775] Server  LOG     ✓ Compiled in 560ms
+[00:07:44.207] Browser ERROR   ./app/page.tsx:137:7
+Ecmascript file had an error
+  135 |   account: address, // liquidator
+  136 | });
+> 137 | const hash = await writeContract(config, request);
+      |       ^^^^
+  138 | if(publicClient){
+  139 |   await publicClient.waitForTransactionReceipt({ hash });
+  140 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:07:51.266] Server  LOG     ✓ Compiled in 166ms
+[00:07:52.208] Browser ERROR   ./app/page.tsx:137:7
+Ecmascript file had an error
+  135 |   account: address, // liquidator
+  136 | });
+> 137 | const hash = await writeContract(config, request);
+      |       ^^^^
+  138 | if(publicClient){
+  139 |   await publicClient.waitForTransactionReceipt({ hash });
+  140 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:07:55.042] Server  LOG     ✓ Compiled in 188ms
+[00:07:55.209] Browser ERROR   ./app/page.tsx:137:7
+Ecmascript file had an error
+  135 |   account: address, // liquidator
+  136 | });
+> 137 | const hash = await writeContract(config, request);
+      |       ^^^^
+  138 | if(publicClient){
+  139 |   await publicClient.waitForTransactionReceipt({ hash });
+  140 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:02.564] Server  LOG     ✓ Compiled in 756ms
+[00:08:03.205] Browser ERROR   ./app/page.tsx:137:7
+Ecmascript file had an error
+  135 |   account: address, // liquidator
+  136 | });
+> 137 | const hash = await writeContract(config, request);
+      |       ^^^^
+  138 | if(publicClient){
+  139 |   await publicClient.waitForTransactionReceipt({ hash });
+  140 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:08.332] Server  LOG     ✓ Compiled in 188ms
+[00:08:09.202] Browser ERROR   ./app/page.tsx:137:7
+Ecmascript file had an error
+  135 |   account: address, // liquidator
+  136 | });
+> 137 | const hash = await writeContract(config, request);
+      |       ^^^^
+  138 | if(publicClient){
+  139 |   await publicClient.waitForTransactionReceipt({ hash });
+  140 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:12.769] Server  LOG     ✓ Compiled in 425ms
+[00:08:13.211] Browser ERROR   ./app/page.tsx:137:7
+Ecmascript file had an error
+  135 |   account: address, // liquidator
+  136 | });
+> 137 | const hash = await writeContract(config, request);
+      |       ^^^^
+  138 | if(publicClient){
+  139 |   await publicClient.waitForTransactionReceipt({ hash });
+  140 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:37.646] Server  LOG     ✓ Compiled in 167ms
+[00:08:38.203] Browser ERROR   ./app/page.tsx:139:7
+Ecmascript file had an error
+  137 |   account: address, // liquidator
+  138 | });
+> 139 | const hash = await writeContract(config, request);
+      |       ^^^^
+  140 | if(publicClient){
+  141 |   await publicClient.waitForTransactionReceipt({ hash });
+  142 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:44.302] Server  LOG     ✓ Compiled in 179ms
+[00:08:45.206] Browser ERROR   ./app/page.tsx:139:7
+Ecmascript file had an error
+  137 |   account: address, // liquidator
+  138 | });
+> 139 | const hash = await writeContract(config, request);
+      |       ^^^^
+  140 | if(publicClient){
+  141 |   await publicClient.waitForTransactionReceipt({ hash });
+  142 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:48.851] Server  LOG     ✓ Compiled in 237ms
+[00:08:49.212] Browser ERROR   ./app/page.tsx:139:7
+Ecmascript file had an error
+  137 |   account: address, // liquidator
+  138 | });
+> 139 | const hash = await writeContract(config, request);
+      |       ^^^^
+  140 | if(publicClient){
+  141 |   await publicClient.waitForTransactionReceipt({ hash });
+  142 | }
+
+the name `hash` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:08:53.628] Server  LOG     ✓ Compiled in 85ms
+[00:09:16.511] Server  LOG     ✓ Compiled in 2.7s
+[00:09:17.228] Browser ERROR   ./app/page.tsx:127:5
+Parsing ecmascript source code failed
+  125 |       await publicClient?.waitForTransactionReceipt({ hash: hashapp });
+  126 |
+> 127 |   r await simulateContract(config, {
+      |     ^^^^^
+  128 |
+  129 |   address: ENGINE_ADDRESS,
+  130 |
+
+Expected ';', '}' or <eof>
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:09:21.432] Server  LOG     ✓ Finished filesystem cache database compaction in 24.5s
+[00:09:21.842] Server  LOG     ✓ Compiled in 2.7s
+[00:09:28.073] Server  LOG     ✓ Compiled in 547ms
+[00:09:32.193] Server  LOG     ✓ Compiled in 70ms
+[00:10:08.200] Server  LOG     ✓ Compiled in 183ms
+[00:10:13.771] Server  LOG     ✓ Compiled in 84ms
+[00:10:19.152] Server  LOG     ✓ Compiled in 119ms
+[00:10:42.438] Server  LOG     ✓ Compiled in 60ms
+[00:10:52.703] Server  LOG     ✓ Compiled in 283ms
+[00:11:02.943] Server  LOG     ✓ Compiled in 113ms
+[00:11:03.219] Browser ERROR   uncaughtError: ReferenceError: liquidateAmount is not defined
+[00:11:04.703] Server  LOG     ✓ Compiled in 1243ms
+[00:11:04.894] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:11:06.216] Browser ERROR   uncaughtError: ReferenceError: liquidateAmount is not defined
+[00:11:08.526] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:10.224] Browser ERROR   uncaughtError: ReferenceError: liquidateAmount is not defined
+[00:11:10.224] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:11:11.189] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:11:12.103] Server  LOG     ✓ Compiled in 2.4s
+[00:11:13.284] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:15.226] Browser ERROR   uncaughtError: ReferenceError: liquidateAmount is not defined
+[00:11:15.226] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:11:16.213] Browser WARN    Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[00:11:16.213] Browser WARN    [Reown Config] Failed to fetch remote project configuration. Using local/default values. {}
+[00:11:16.790] Server  LOG     ✓ Compiled in 150ms
+[00:11:16.885] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:11:19.235] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:21.216] Browser ERROR   uncaughtError: ReferenceError: liquidateAmount is not defined
+[00:11:21.216] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:11:22.212] Browser WARN    Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[00:11:22.212] Browser WARN    [Reown Config] Failed to fetch remote project configuration. Using local/default values. {}
+[00:12:11.565] Server  LOG     ✓ Compiled in 58ms
+[00:12:11.746] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:12:13.468] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:18.615] Browser ERROR   uncaughtError: ReferenceError: liquidateAmount is not defined
+[00:12:18.615] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:12:19.108] Browser WARN    Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[00:12:19.108] Browser WARN    [Reown Config] Failed to fetch remote project configuration. Using local/default values. {}
+[00:12:43.882] Server  LOG     ✓ Compiled in 159ms
+[00:12:44.006] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:12:47.185] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:48.527] Browser ERROR   uncaughtError: ReferenceError: liquidateAmount is not defined
+[00:12:49.200] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:12:50.547] Server  LOG     ✓ Compiled in 46ms
+[00:12:50.635] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:12:50.638] Browser WARN    Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[00:12:50.638] Browser WARN    [Reown Config] Failed to fetch remote project configuration. Using local/default values. {}
+[00:12:52.504] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:54.201] Browser ERROR   uncaughtError: ReferenceError: liquidateAmount is not defined
+[00:12:54.201] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:12:55.274] Browser WARN    Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[00:12:55.274] Browser WARN    [Reown Config] Failed to fetch remote project configuration. Using local/default values. {}
+[00:13:05.061] Server  LOG     ✓ Compiled in 112ms
+[00:13:05.133] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:13:07.514] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:09.202] Browser ERROR   uncaughtError: ReferenceError: liquidateAmount is not defined
+[00:13:09.202] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:13:10.190] Browser WARN    Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[00:13:10.190] Browser WARN    [Reown Config] Failed to fetch remote project configuration. Using local/default values. {}
+[00:13:26.911] Server  LOG     ✓ Compiled in 152ms
+[00:13:26.992] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:13:28.591] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:30.210] Browser ERROR   uncaughtError: ReferenceError: accliquidateAmount is not defined
+[00:13:30.210] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:13:31.203] Browser WARN    Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[00:13:31.203] Browser WARN    [Reown Config] Failed to fetch remote project configuration. Using local/default values. {}
+[00:13:33.805] Server  LOG     ✓ Compiled in 230ms
+[00:13:34.095] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:13:36.795] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:39.211] Browser ERROR   uncaughtError: ReferenceError: accounts is not defined
+[00:13:39.211] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:13:40.357] Browser WARN    Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[00:13:40.357] Browser WARN    [Reown Config] Failed to fetch remote project configuration. Using local/default values. {}
+[00:14:10.013] Server  LOG     ✓ Compiled in 237ms
+[00:14:10.105] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:14:12.838] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:14.221] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:14:15.202] Browser WARN    Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[00:14:15.202] Browser WARN    [Reown Config] Failed to fetch remote project configuration. Using local/default values. {}
+[00:14:26.827] Server  LOG     ✓ Compiled in 153ms
+[00:27:47.573] Server  LOG     ✓ Compiled in 66ms
+[00:42:40.054] Server  LOG     ✓ Compiled in 282ms
+[00:46:02.297] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:46:02.620] Browser WARN    WalletConnect Core is already initialized. This is probably a mistake and can lead to unexpected behavior. Init() was called 2 times.
+[00:46:03.131] Browser WARN    Lit is in dev mode. Not recommended for production! See https://lit.dev/msg/dev-mode for more information.
+[00:46:03.302] Browser WARN    [Reown Config] Failed to fetch remote project configuration. Using local/default values. {}

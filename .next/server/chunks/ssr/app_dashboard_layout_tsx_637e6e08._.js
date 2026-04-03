@@ -1,0 +1,3 @@
+module.exports=[46927,a=>{"use strict";var b=a.i(33256);function c({children:a}){return(0,b.jsxs)("div",{className:"flex h-screen flex-col md:flex-row md:overflow-hidden",children:[(0,b.jsx)("div",{className:"w-full flex-none md:w-64"}),(0,b.jsx)("div",{className:"grow p-6 md:overflow-y-auto md:p-12",children:a})]})}a.s(["default",()=>c])}];
+
+//# sourceMappingURL=app_dashboard_layout_tsx_637e6e08._.js.map
